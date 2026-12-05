@@ -297,5 +297,18 @@
     "created_at_utc": "2026-11-27T02:33:23Z",
     "video_id": "WKAItTA5HJk",
     "scheduled_for": "2026-11-27T08:30:00Z"
+  },
+  {
+    "question": "A boutique sells 97 shirts at $94 each. What is the total revenue?",
+    "topic": "Speed Mental Multiplication Trick",
+    "difficulty": "EASY",
+    "timer": 12,
+    "timer_style": "ring",
+    "theme": "Emerald Coral",
+    "voice": "en-GB-RyanNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-05T01:09:45Z",
+    "video_id": "uSO3RobQk8o",
+    "scheduled_for": "2026-12-05T02:30:00Z"
   }
 ]
