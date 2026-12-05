@@ -336,5 +336,18 @@
     "created_at_utc": "2026-12-05T08:31:37Z",
     "video_id": "orv4HJH_oKM",
     "scheduled_for": "2026-12-05T14:30:00Z"
+  },
+  {
+    "question": "A coffee shop sells 3/4 lb of beans for $5 and 5/6 lb for $6. Which deal gives the lower price per pound?",
+    "topic": "Fraction & Ratio Quick Comparison",
+    "difficulty": "HARD",
+    "timer": 25,
+    "timer_style": "ring",
+    "theme": "Solar Sky",
+    "voice": "en-US-GuyNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-05T14:26:48Z",
+    "video_id": "qNTx4Y-MHp8",
+    "scheduled_for": "2026-12-06T02:30:00Z"
   }
 ]
