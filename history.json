@@ -323,5 +323,18 @@
     "created_at_utc": "2026-12-05T02:40:54Z",
     "video_id": "npsaz1JmhXI",
     "scheduled_for": "2026-12-05T08:30:00Z"
+  },
+  {
+    "question": "A retailer’s price tags follow this pattern: $6, $14, $30, $62, ... what is the next price?",
+    "topic": "Number Sequence & Pattern Puzzle",
+    "difficulty": "MEDIUM",
+    "timer": 18,
+    "timer_style": "ring",
+    "theme": "Electric Violet",
+    "voice": "en-US-AriaNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-05T08:31:37Z",
+    "video_id": "orv4HJH_oKM",
+    "scheduled_for": "2026-12-05T14:30:00Z"
   }
 ]
