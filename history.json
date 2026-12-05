@@ -310,5 +310,18 @@
     "created_at_utc": "2026-12-05T01:09:45Z",
     "video_id": "uSO3RobQk8o",
     "scheduled_for": "2026-12-05T02:30:00Z"
+  },
+  {
+    "question": "A $120 drone is discounted 30 percentage off, then another 25 percentage off the new price. What is the final discount percentage?",
+    "topic": "Order of Operations (PEMDAS) Trap",
+    "difficulty": "HARD",
+    "timer": 25,
+    "timer_style": "ring",
+    "theme": "Cyber Cyan",
+    "voice": "en-US-ChristopherNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-05T02:40:54Z",
+    "video_id": "npsaz1JmhXI",
+    "scheduled_for": "2026-12-05T08:30:00Z"
   }
 ]
