@@ -362,5 +362,18 @@
     "created_at_utc": "2026-12-05T20:21:36Z",
     "video_id": "Xzl34CwvIKs",
     "scheduled_for": "2026-12-06T08:30:00Z"
+  },
+  {
+    "question": "A square plot measures 48 m on each side. If each square metre costs $3, what is the total price?",
+    "topic": "Square & Square Root Shortcut",
+    "difficulty": "HARD",
+    "timer": 25,
+    "timer_style": "ring",
+    "theme": "Cyber Cyan",
+    "voice": "en-US-ChristopherNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-06T02:30:35Z",
+    "video_id": "QVnIAd6T4Y0",
+    "scheduled_for": "2026-12-06T14:30:00Z"
   }
 ]
