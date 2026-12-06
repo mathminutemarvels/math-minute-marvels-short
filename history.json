@@ -388,5 +388,18 @@
     "created_at_utc": "2026-12-06T08:29:19Z",
     "video_id": "ajqtqhZUMmo",
     "scheduled_for": "2026-12-07T02:30:00Z"
+  },
+  {
+    "question": "A bike costs $250 after a price rise of one quarter. What percentage of the final $250 is the increase?",
+    "topic": "Percentage Increase & Reverse Trick",
+    "difficulty": "EASY",
+    "timer": 12,
+    "timer_style": "ring",
+    "theme": "Solar Sky",
+    "voice": "en-US-GuyNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-06T14:23:58Z",
+    "video_id": "OgsTlnc3iNQ",
+    "scheduled_for": "2026-12-07T08:30:00Z"
   }
 ]
