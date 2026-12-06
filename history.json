@@ -375,5 +375,18 @@
     "created_at_utc": "2026-12-06T02:30:35Z",
     "video_id": "QVnIAd6T4Y0",
     "scheduled_for": "2026-12-06T14:30:00Z"
+  },
+  {
+    "question": "Alex is three years older than Ben. Each has a bank balance equal to ten times his age in dollars. Together they have $570. How old is Ben?",
+    "topic": "Algebra Age & Balance Riddle",
+    "difficulty": "MEDIUM",
+    "timer": 18,
+    "timer_style": "ring",
+    "theme": "Electric Violet",
+    "voice": "en-US-AriaNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-06T08:29:19Z",
+    "video_id": "ajqtqhZUMmo",
+    "scheduled_for": "2026-12-07T02:30:00Z"
   }
 ]
