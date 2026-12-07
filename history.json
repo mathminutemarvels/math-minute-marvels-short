@@ -453,5 +453,18 @@
     "created_at_utc": "2026-12-07T14:43:02Z",
     "video_id": "1zwB5J7wj-Y",
     "scheduled_for": "2026-12-08T14:30:00Z"
+  },
+  {
+    "question": "A triangular sale sign shows a $20 discount at one corner and a $35 discount at another. The angles at those corners are 30° and 45°. What is the missing angle?",
+    "topic": "Visual Geometry & Missing Angle",
+    "difficulty": "EASY",
+    "timer": 12,
+    "timer_style": "ring",
+    "theme": "Emerald Coral",
+    "voice": "en-GB-RyanNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-07T20:43:29Z",
+    "video_id": "F5qhkLrFWuY",
+    "scheduled_for": "2026-12-09T02:30:00Z"
   }
 ]
