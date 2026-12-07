@@ -414,5 +414,18 @@
     "created_at_utc": "2026-12-06T20:22:07Z",
     "video_id": "__DqvMKSiL4",
     "scheduled_for": "2026-12-07T14:30:00Z"
+  },
+  {
+    "question": "A gadget costs $200. After a $30 discount, an eight percent sales tax is added. What is the final price?",
+    "topic": "Order of Operations (PEMDAS) Trap",
+    "difficulty": "EASY",
+    "timer": 12,
+    "timer_style": "ring",
+    "theme": "Cyber Cyan",
+    "voice": "en-US-ChristopherNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-07T02:35:10Z",
+    "video_id": "ak1dxIhm0nc",
+    "scheduled_for": "2026-12-08T02:30:00Z"
   }
 ]
