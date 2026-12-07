@@ -440,5 +440,18 @@
     "created_at_utc": "2026-12-07T09:07:20Z",
     "video_id": "XTfgJrqW5NE",
     "scheduled_for": "2026-12-08T08:30:00Z"
+  },
+  {
+    "question": "Store A: 2 kg nuts $14. Store B: 3 kg nuts $18. Which is cheaper per kg? Write B’s price per kg as a fraction of A’s.",
+    "topic": "Fraction & Ratio Quick Comparison",
+    "difficulty": "HARD",
+    "timer": 25,
+    "timer_style": "ring",
+    "theme": "Solar Sky",
+    "voice": "en-US-GuyNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-07T14:43:02Z",
+    "video_id": "1zwB5J7wj-Y",
+    "scheduled_for": "2026-12-08T14:30:00Z"
   }
 ]
