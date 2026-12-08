@@ -466,5 +466,18 @@
     "created_at_utc": "2026-12-07T20:43:29Z",
     "video_id": "F5qhkLrFWuY",
     "scheduled_for": "2026-12-09T02:30:00Z"
+  },
+  {
+    "question": "A tech store sells 97 gadgets each priced at $97. What is the total revenue using the square shortcut?",
+    "topic": "Square & Square Root Shortcut",
+    "difficulty": "HARD",
+    "timer": 25,
+    "timer_style": "ring",
+    "theme": "Cyber Cyan",
+    "voice": "en-US-ChristopherNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-08T02:37:01Z",
+    "video_id": "_3fNoR9RaWE",
+    "scheduled_for": "2026-12-09T08:30:00Z"
   }
 ]
