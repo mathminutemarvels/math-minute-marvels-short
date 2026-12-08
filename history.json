@@ -479,5 +479,18 @@
     "created_at_utc": "2026-12-08T02:37:01Z",
     "video_id": "_3fNoR9RaWE",
     "scheduled_for": "2026-12-09T08:30:00Z"
+  },
+  {
+    "question": "You're 3 years younger than your brother. Your years are $6, his $4. Total $112. How much do you have?",
+    "topic": "Algebra Age & Balance Riddle",
+    "difficulty": "EASY",
+    "timer": 12,
+    "timer_style": "ring",
+    "theme": "Electric Violet",
+    "voice": "en-US-AriaNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-08T08:45:41Z",
+    "video_id": "0SwkV9RAFPs",
+    "scheduled_for": "2026-12-09T14:30:00Z"
   }
 ]
