@@ -518,5 +518,18 @@
     "created_at_utc": "2026-12-08T20:27:15Z",
     "video_id": "g8cUy8CG9ME",
     "scheduled_for": "2026-12-10T08:30:00Z"
+  },
+  {
+    "question": "A coffee shop bill shows $8 + 4 × 3 - $2. What is the total?",
+    "topic": "Order of Operations (PEMDAS) Trap",
+    "difficulty": "EASY",
+    "timer": 12,
+    "timer_style": "ring",
+    "theme": "Cyber Cyan",
+    "voice": "en-US-ChristopherNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-09T02:35:44Z",
+    "video_id": "A9eTG6HEmHI",
+    "scheduled_for": "2026-12-10T14:30:00Z"
   }
 ]
