@@ -570,5 +570,18 @@
     "created_at_utc": "2026-12-09T20:48:27Z",
     "video_id": "3wLvHSp1a_I",
     "scheduled_for": "2026-12-11T14:30:00Z"
+  },
+  {
+    "question": "A store discounts a $78 item by $22. Using the difference of squares shortcut, what is 78² − 22²?",
+    "topic": "Square & Square Root Shortcut",
+    "difficulty": "EASY",
+    "timer": 12,
+    "timer_style": "ring",
+    "theme": "Cyber Cyan",
+    "voice": "en-US-ChristopherNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-10T03:15:52Z",
+    "video_id": "aAaJG-7Wfzg",
+    "scheduled_for": "2026-12-12T02:30:00Z"
   }
 ]
