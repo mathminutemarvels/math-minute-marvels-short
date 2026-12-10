@@ -609,5 +609,18 @@
     "created_at_utc": "2026-12-10T15:32:07Z",
     "video_id": "UddIy5LkSXo",
     "scheduled_for": "2026-12-12T14:30:00Z"
+  },
+  {
+    "question": "A boutique sells 48 scarves at $125 each. What is the total sales amount?",
+    "topic": "Speed Mental Multiplication Trick",
+    "difficulty": "EASY",
+    "timer": 12,
+    "timer_style": "ring",
+    "theme": "Emerald Coral",
+    "voice": "en-GB-RyanNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-10T20:52:06Z",
+    "video_id": "s2nnKG6QpxM",
+    "scheduled_for": "2026-12-13T02:30:00Z"
   }
 ]
