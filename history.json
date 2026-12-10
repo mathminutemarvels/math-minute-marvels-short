@@ -596,5 +596,18 @@
     "created_at_utc": "2026-12-10T09:40:44Z",
     "video_id": "SC34WxH3tF0",
     "scheduled_for": "2026-12-12T08:30:00Z"
+  },
+  {
+    "question": "A bike costs $250. Its price is first raised by fifteen percentage, then a fifteen percentage discount is applied to the new price. What is the net percentage change from the original price?",
+    "topic": "Percentage Increase & Reverse Trick",
+    "difficulty": "HARD",
+    "timer": 25,
+    "timer_style": "ring",
+    "theme": "Solar Sky",
+    "voice": "en-US-GuyNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-10T15:32:07Z",
+    "video_id": "UddIy5LkSXo",
+    "scheduled_for": "2026-12-12T14:30:00Z"
   }
 ]
