@@ -622,5 +622,18 @@
     "created_at_utc": "2026-12-10T20:52:06Z",
     "video_id": "s2nnKG6QpxM",
     "scheduled_for": "2026-12-13T02:30:00Z"
+  },
+  {
+    "question": "Buy 3 gadgets at $45 each, then add a shipping fee of $12 ÷ 2. What’s the total cost?",
+    "topic": "Order of Operations (PEMDAS) Trap",
+    "difficulty": "HARD",
+    "timer": 25,
+    "timer_style": "ring",
+    "theme": "Cyber Cyan",
+    "voice": "en-US-ChristopherNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-11T03:10:07Z",
+    "video_id": "5LN-4MTN1VE",
+    "scheduled_for": "2026-12-13T08:30:00Z"
   }
 ]
