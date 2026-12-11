@@ -635,5 +635,18 @@
     "created_at_utc": "2026-12-11T03:10:07Z",
     "video_id": "5LN-4MTN1VE",
     "scheduled_for": "2026-12-13T08:30:00Z"
+  },
+  {
+    "question": "A boutique’s price tags follow this pattern: $4, $11, $25, $53, what is the next price?",
+    "topic": "Number Sequence & Pattern Puzzle",
+    "difficulty": "EASY",
+    "timer": 12,
+    "timer_style": "ring",
+    "theme": "Electric Violet",
+    "voice": "en-US-AriaNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-11T09:25:50Z",
+    "video_id": "hgAoYEiAPHM",
+    "scheduled_for": "2026-12-13T14:30:00Z"
   }
 ]
