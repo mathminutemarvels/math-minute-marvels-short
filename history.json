@@ -752,5 +752,18 @@
     "created_at_utc": "2026-12-12T15:50:26Z",
     "video_id": "f2gUvHIqcs4",
     "scheduled_for": "2026-12-14T14:30:00Z"
+  },
+  {
+    "question": "Mia is twice Sam’s age. Each saves five dollars per year of age. Together they have $750. How old is Sam?",
+    "topic": "Algebra Age & Balance Riddle",
+    "difficulty": "EASY",
+    "timer": 12,
+    "timer_style": "ring",
+    "theme": "Solar Sky",
+    "voice": "en-US-GuyNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-12T23:19:03Z",
+    "video_id": "bUkZpiPY5Qc",
+    "scheduled_for": "2026-12-15T02:30:00Z"
   }
 ]
