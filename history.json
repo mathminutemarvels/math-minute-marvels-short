@@ -778,5 +778,18 @@
     "created_at_utc": "2026-12-13T05:21:43Z",
     "video_id": "A2NarVjsmB8",
     "scheduled_for": "2026-12-15T08:30:00Z"
+  },
+  {
+    "question": "Laptop $120, handling $15 per item for 2 items, then $20 rebate. Total cost?",
+    "topic": "Order of Operations (PEMDAS) Trap",
+    "difficulty": "HARD",
+    "timer": 25,
+    "timer_style": "ring",
+    "theme": "Cyber Cyan",
+    "voice": "en-US-ChristopherNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-13T08:08:04Z",
+    "video_id": "EYcOnPkE4l8",
+    "scheduled_for": "2026-12-15T14:30:00Z"
   }
 ]
