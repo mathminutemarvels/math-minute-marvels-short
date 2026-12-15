@@ -869,5 +869,18 @@
     "created_at_utc": "2026-12-15T14:47:37Z",
     "video_id": "iZlseRUeFms",
     "scheduled_for": "2026-12-17T14:30:00Z"
+  },
+  {
+    "question": "A sale sign is a triangle. One corner offers $15 off at 40°, another offers $25 off at 55°. What is the missing interior angle?",
+    "topic": "Visual Geometry & Missing Angle",
+    "difficulty": "EASY",
+    "timer": 12,
+    "timer_style": "ring",
+    "theme": "Emerald Coral",
+    "voice": "en-GB-RyanNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-15T20:39:11Z",
+    "video_id": "eeegz5FxZV0",
+    "scheduled_for": "2026-12-18T02:30:00Z"
   }
 ]
