@@ -830,5 +830,18 @@
     "created_at_utc": "2026-12-14T16:00:45Z",
     "video_id": "_FCfC33TuiI",
     "scheduled_for": "2026-12-16T14:30:00Z"
+  },
+  {
+    "question": "A store sells 96 items at $98 each. What is the total revenue?",
+    "topic": "Speed Mental Multiplication Trick",
+    "difficulty": "HARD",
+    "timer": 25,
+    "timer_style": "ring",
+    "theme": "Cyber Cyan",
+    "voice": "en-US-ChristopherNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-15T04:00:15Z",
+    "video_id": "1nZKPfMBzZ0",
+    "scheduled_for": "2026-12-17T02:30:00Z"
   }
 ]
