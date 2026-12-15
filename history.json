@@ -856,5 +856,18 @@
     "created_at_utc": "2026-12-15T10:57:37Z",
     "video_id": "NuvqQq9HHJ8",
     "scheduled_for": "2026-12-17T08:30:00Z"
+  },
+  {
+    "question": "Tom is 4 years older than his sister. Together their ages equal his bank balance of $84. How old is Tom?",
+    "topic": "Algebra Age & Balance Riddle",
+    "difficulty": "MEDIUM",
+    "timer": 18,
+    "timer_style": "ring",
+    "theme": "Solar Sky",
+    "voice": "en-US-GuyNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-15T14:47:37Z",
+    "video_id": "iZlseRUeFms",
+    "scheduled_for": "2026-12-17T14:30:00Z"
   }
 ]
