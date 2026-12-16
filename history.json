@@ -921,5 +921,18 @@
     "created_at_utc": "2026-12-16T08:59:36Z",
     "video_id": "X9ORVv8juIw",
     "scheduled_for": "2026-12-19T02:30:00Z"
+  },
+  {
+    "question": "A gym sells 12‑mo for $480, 6‑mo for $270. Which is cheaper per month? Give the ratio lower to higher.",
+    "topic": "Fraction & Ratio Quick Comparison",
+    "difficulty": "MEDIUM",
+    "timer": 18,
+    "timer_style": "ring",
+    "theme": "Emerald Coral",
+    "voice": "en-GB-RyanNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-16T12:42:20Z",
+    "video_id": "HBpkUr7xh_c",
+    "scheduled_for": "2026-12-19T08:30:00Z"
   }
 ]
