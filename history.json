@@ -882,5 +882,18 @@
     "created_at_utc": "2026-12-15T20:39:11Z",
     "video_id": "eeegz5FxZV0",
     "scheduled_for": "2026-12-18T02:30:00Z"
+  },
+  {
+    "question": "A café bill reads $9 + 6 × 3 - $12 ÷ 4. What is the total amount due?",
+    "topic": "Order of Operations (PEMDAS) Trap",
+    "difficulty": "HARD",
+    "timer": 25,
+    "timer_style": "ring",
+    "theme": "Cyber Cyan",
+    "voice": "en-US-ChristopherNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-16T03:06:02Z",
+    "video_id": "xgqHoT3-FXo",
+    "scheduled_for": "2026-12-18T08:30:00Z"
   }
 ]
