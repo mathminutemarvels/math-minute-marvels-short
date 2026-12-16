@@ -895,5 +895,18 @@
     "created_at_utc": "2026-12-16T03:06:02Z",
     "video_id": "xgqHoT3-FXo",
     "scheduled_for": "2026-12-18T08:30:00Z"
+  },
+  {
+    "question": "A $200 laptop’s price is increased by a certain percentage, then the same percentage is taken off, and the final price is $180. What percentage was applied?",
+    "topic": "Percentage Increase & Reverse Trick",
+    "difficulty": "MEDIUM",
+    "timer": 18,
+    "timer_style": "ring",
+    "theme": "Electric Violet",
+    "voice": "en-US-AriaNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-16T06:45:40Z",
+    "video_id": "l4zHj4mhhHU",
+    "scheduled_for": "2026-12-18T14:30:00Z"
   }
 ]
