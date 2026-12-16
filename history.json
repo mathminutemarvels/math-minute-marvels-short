@@ -947,5 +947,18 @@
     "created_at_utc": "2026-12-16T18:16:10Z",
     "video_id": "c-VKBb6SHR8",
     "scheduled_for": "2026-12-19T14:30:00Z"
+  },
+  {
+    "question": "What number comes next in the sequence: 4, 11, 25, 53, … ?",
+    "topic": "Number Sequence & Pattern Puzzle",
+    "difficulty": "EASY",
+    "timer": 12,
+    "timer_style": "ring",
+    "theme": "Electric Violet",
+    "voice": "en-US-AriaNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-16T22:07:16Z",
+    "video_id": "xLH-sDsjdXg",
+    "scheduled_for": "2026-12-20T02:30:00Z"
   }
 ]
