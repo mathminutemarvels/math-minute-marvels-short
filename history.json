@@ -934,5 +934,18 @@
     "created_at_utc": "2026-12-16T12:42:20Z",
     "video_id": "HBpkUr7xh_c",
     "scheduled_for": "2026-12-19T08:30:00Z"
+  },
+  {
+    "question": "A boutique orders 97 shirts priced at $94 each. What is the total cost?",
+    "topic": "Speed Mental Multiplication Trick",
+    "difficulty": "HARD",
+    "timer": 25,
+    "timer_style": "ring",
+    "theme": "Cyber Cyan",
+    "voice": "en-US-ChristopherNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-16T18:16:10Z",
+    "video_id": "c-VKBb6SHR8",
+    "scheduled_for": "2026-12-19T14:30:00Z"
   }
 ]
