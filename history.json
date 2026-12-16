@@ -908,5 +908,18 @@
     "created_at_utc": "2026-12-16T06:45:40Z",
     "video_id": "l4zHj4mhhHU",
     "scheduled_for": "2026-12-18T14:30:00Z"
+  },
+  {
+    "question": "Calculate 78² − 22² using the square shortcut.",
+    "topic": "Square & Square Root Shortcut",
+    "difficulty": "EASY",
+    "timer": 12,
+    "timer_style": "ring",
+    "theme": "Solar Sky",
+    "voice": "en-US-GuyNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-16T08:59:36Z",
+    "video_id": "X9ORVv8juIw",
+    "scheduled_for": "2026-12-19T02:30:00Z"
   }
 ]
