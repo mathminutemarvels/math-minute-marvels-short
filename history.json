@@ -999,5 +999,18 @@
     "created_at_utc": "2026-12-17T14:34:26Z",
     "video_id": "kpkWXoEWp98",
     "scheduled_for": "2026-12-21T02:30:00Z"
+  },
+  {
+    "question": "A $180 jacket price rises by a quarter and ends at $225. What percentage of the final $225 is the increase?",
+    "topic": "Percentage Increase & Reverse Trick",
+    "difficulty": "EASY",
+    "timer": 12,
+    "timer_style": "ring",
+    "theme": "Electric Violet",
+    "voice": "en-US-AriaNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-17T18:36:47Z",
+    "video_id": "8kXm-K9TSoQ",
+    "scheduled_for": "2026-12-21T08:30:00Z"
   }
 ]
