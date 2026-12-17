@@ -986,5 +986,18 @@
     "created_at_utc": "2026-12-17T07:32:18Z",
     "video_id": "GlgOQDW26OA",
     "scheduled_for": "2026-12-20T14:30:00Z"
+  },
+  {
+    "question": "A bill shows $50 - $10 × 2 + $30 ÷ 5. What is the total amount due?",
+    "topic": "Order of Operations (PEMDAS) Trap",
+    "difficulty": "HARD",
+    "timer": 25,
+    "timer_style": "ring",
+    "theme": "Cyber Cyan",
+    "voice": "en-US-ChristopherNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-17T14:34:26Z",
+    "video_id": "kpkWXoEWp98",
+    "scheduled_for": "2026-12-21T02:30:00Z"
   }
 ]
