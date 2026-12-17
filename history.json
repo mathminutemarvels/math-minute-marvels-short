@@ -1012,5 +1012,18 @@
     "created_at_utc": "2026-12-17T18:36:47Z",
     "video_id": "8kXm-K9TSoQ",
     "scheduled_for": "2026-12-21T08:30:00Z"
+  },
+  {
+    "question": "A fundraiser collected $5,041. Using a nearby perfect square shortcut, how many $71 donations were received?",
+    "topic": "Square & Square Root Shortcut",
+    "difficulty": "MEDIUM",
+    "timer": 18,
+    "timer_style": "ring",
+    "theme": "Solar Sky",
+    "voice": "en-US-GuyNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-17T23:00:06Z",
+    "video_id": "TT7syXDsMZ0",
+    "scheduled_for": "2026-12-21T14:30:00Z"
   }
 ]
