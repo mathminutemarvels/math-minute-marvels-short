@@ -1064,5 +1064,18 @@
     "created_at_utc": "2026-12-18T18:18:23Z",
     "video_id": "x1BV6sGz7tI",
     "scheduled_for": "2026-12-22T14:30:00Z"
+  },
+  {
+    "question": "Liam is three years older than Maya. Together their ages equal Liam's bank balance of $105. How old is Liam?",
+    "topic": "Algebra Age & Balance Riddle",
+    "difficulty": "MEDIUM",
+    "timer": 18,
+    "timer_style": "ring",
+    "theme": "Solar Sky",
+    "voice": "en-US-GuyNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-18T23:00:24Z",
+    "video_id": "YR4ZrhXHNyo",
+    "scheduled_for": "2026-12-23T02:30:00Z"
   }
 ]
