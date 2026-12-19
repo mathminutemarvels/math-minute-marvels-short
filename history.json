@@ -1116,5 +1116,18 @@
     "created_at_utc": "2026-12-19T17:49:08Z",
     "video_id": "sYsC97C7eCw",
     "scheduled_for": "2026-12-24T02:30:00Z"
+  },
+  {
+    "question": "Using the square difference shortcut, find 78² − 22².",
+    "topic": "Square & Square Root Shortcut",
+    "difficulty": "EASY",
+    "timer": 12,
+    "timer_style": "ring",
+    "theme": "Solar Sky",
+    "voice": "en-US-GuyNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-19T22:28:56Z",
+    "video_id": "r2nFh5Zigug",
+    "scheduled_for": "2026-12-24T08:30:00Z"
   }
 ]
