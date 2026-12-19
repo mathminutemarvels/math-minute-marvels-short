@@ -1077,5 +1077,18 @@
     "created_at_utc": "2026-12-18T23:00:24Z",
     "video_id": "YR4ZrhXHNyo",
     "scheduled_for": "2026-12-23T02:30:00Z"
+  },
+  {
+    "question": "A triangular sale sign offers $20 off at a 30° corner and $35 off at a 45° corner. Find the missing interior angle.",
+    "topic": "Visual Geometry & Missing Angle",
+    "difficulty": "HARD",
+    "timer": 25,
+    "timer_style": "ring",
+    "theme": "Emerald Coral",
+    "voice": "en-GB-RyanNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-19T06:40:55Z",
+    "video_id": "GOoUXbF673E",
+    "scheduled_for": "2026-12-23T08:30:00Z"
   }
 ]
