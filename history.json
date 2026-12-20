@@ -1129,5 +1129,18 @@
     "created_at_utc": "2026-12-19T22:28:56Z",
     "video_id": "r2nFh5Zigug",
     "scheduled_for": "2026-12-24T08:30:00Z"
+  },
+  {
+    "question": "A small latte costs $3.50 for 12 oz and a large latte costs $5.25 for 20 oz. Which size has the lower price per ounce? Give the ratio of the lower cost per ounce to the higher cost per ounce in simplest form.",
+    "topic": "Fraction & Ratio Quick Comparison",
+    "difficulty": "MEDIUM",
+    "timer": 18,
+    "timer_style": "ring",
+    "theme": "Emerald Coral",
+    "voice": "en-GB-RyanNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-20T06:49:21Z",
+    "video_id": "u_ufloqrhFg",
+    "scheduled_for": "2026-12-24T14:30:00Z"
   }
 ]
