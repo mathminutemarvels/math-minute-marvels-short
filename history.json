@@ -1142,5 +1142,18 @@
     "created_at_utc": "2026-12-20T06:49:21Z",
     "video_id": "u_ufloqrhFg",
     "scheduled_for": "2026-12-24T14:30:00Z"
+  },
+  {
+    "question": "A boutique sells 48 scarves at $125 each. What is the total sales amount? Use the speed mental multiplication trick.",
+    "topic": "Speed Mental Multiplication Trick",
+    "difficulty": "EASY",
+    "timer": 12,
+    "timer_style": "ring",
+    "theme": "Cyber Cyan",
+    "voice": "en-US-ChristopherNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-20T13:41:02Z",
+    "video_id": "LaOJGpqs4HQ",
+    "scheduled_for": "2026-12-25T02:30:00Z"
   }
 ]
