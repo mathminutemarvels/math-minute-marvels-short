@@ -1168,5 +1168,18 @@
     "created_at_utc": "2026-12-20T17:54:11Z",
     "video_id": "QcIrCd6saWI",
     "scheduled_for": "2026-12-25T08:30:00Z"
+  },
+  {
+    "question": "Ava is twice as old as Ben. Their combined ages equal the family budget of $150. How old is Ava?",
+    "topic": "Algebra Age & Balance Riddle",
+    "difficulty": "EASY",
+    "timer": 12,
+    "timer_style": "ring",
+    "theme": "Solar Sky",
+    "voice": "en-US-GuyNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-20T22:42:42Z",
+    "video_id": "Qacl_pJ2IEY",
+    "scheduled_for": "2026-12-25T14:30:00Z"
   }
 ]
