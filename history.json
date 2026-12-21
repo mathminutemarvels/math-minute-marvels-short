@@ -1181,5 +1181,18 @@
     "created_at_utc": "2026-12-20T22:42:42Z",
     "video_id": "Qacl_pJ2IEY",
     "scheduled_for": "2026-12-25T14:30:00Z"
+  },
+  {
+    "question": "In a convex quadrilateral, angles A, B, C, D are consecutive. A is 40° less than C. B is twice D. A + B = 180°. What is angle D (in degrees)?",
+    "topic": "Visual Geometry & Missing Angle",
+    "difficulty": "HARD",
+    "timer": 25,
+    "timer_style": "ring",
+    "theme": "Emerald Coral",
+    "voice": "en-GB-RyanNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-21T07:35:15Z",
+    "video_id": "AU1vIMskSYo",
+    "scheduled_for": "2026-12-26T02:30:00Z"
   }
 ]
