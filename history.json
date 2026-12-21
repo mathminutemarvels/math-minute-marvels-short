@@ -1194,5 +1194,18 @@
     "created_at_utc": "2026-12-21T07:35:15Z",
     "video_id": "AU1vIMskSYo",
     "scheduled_for": "2026-12-26T02:30:00Z"
+  },
+  {
+    "question": "$50 item minus $5, then ×3, then add $20 ÷4. What is the final total?",
+    "topic": "Order of Operations (PEMDAS) Trap",
+    "difficulty": "MEDIUM",
+    "timer": 18,
+    "timer_style": "ring",
+    "theme": "Cyber Cyan",
+    "voice": "en-US-ChristopherNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-21T17:06:42Z",
+    "video_id": "1hrzEsgmoBc",
+    "scheduled_for": "2026-12-26T08:30:00Z"
   }
 ]
