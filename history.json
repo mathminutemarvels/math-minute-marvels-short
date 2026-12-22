@@ -1259,5 +1259,18 @@
     "created_at_utc": "2026-12-22T19:59:59Z",
     "video_id": "FH7BFWOM7dI",
     "scheduled_for": "2026-12-27T14:30:00Z"
+  },
+  {
+    "question": "A boutique’s daily sales follow the pattern: $6, $14, $30, $62, ... what is the next day’s sales amount?",
+    "topic": "Number Sequence & Pattern Puzzle",
+    "difficulty": "MEDIUM",
+    "timer": 18,
+    "timer_style": "ring",
+    "theme": "Electric Violet",
+    "voice": "en-US-AriaNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-22T23:56:41Z",
+    "video_id": "5xCCccMFKWw",
+    "scheduled_for": "2026-12-28T02:30:00Z"
   }
 ]
