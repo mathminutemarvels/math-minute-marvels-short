@@ -1220,5 +1220,18 @@
     "created_at_utc": "2026-12-22T01:46:54Z",
     "video_id": "68g-OzeRTz8",
     "scheduled_for": "2026-12-26T14:30:00Z"
+  },
+  {
+    "question": "A gadget costs $78. A bundle adds $22 to the price while a clearance option subtracts $22. Using the square shortcut, what is the product of the bundle price and the clearance price?",
+    "topic": "Square & Square Root Shortcut",
+    "difficulty": "MEDIUM",
+    "timer": 18,
+    "timer_style": "ring",
+    "theme": "Solar Sky",
+    "voice": "en-US-GuyNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-22T07:44:35Z",
+    "video_id": "7rogv2PvJlA",
+    "scheduled_for": "2026-12-27T02:30:00Z"
   }
 ]
