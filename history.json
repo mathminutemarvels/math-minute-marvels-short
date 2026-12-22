@@ -1246,5 +1246,18 @@
     "created_at_utc": "2026-12-22T15:15:56Z",
     "video_id": "t4UjoeMgoLI",
     "scheduled_for": "2026-12-27T08:30:00Z"
+  },
+  {
+    "question": "A boutique orders 97 shirts priced at $94 each. What is the total cost using the speed mental multiplication trick?",
+    "topic": "Speed Mental Multiplication Trick",
+    "difficulty": "EASY",
+    "timer": 12,
+    "timer_style": "ring",
+    "theme": "Cyber Cyan",
+    "voice": "en-US-ChristopherNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-22T19:59:59Z",
+    "video_id": "FH7BFWOM7dI",
+    "scheduled_for": "2026-12-27T14:30:00Z"
   }
 ]
