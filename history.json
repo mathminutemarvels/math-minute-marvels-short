@@ -1285,5 +1285,18 @@
     "created_at_utc": "2026-12-23T07:34:44Z",
     "video_id": "4fEBcvq-OKA",
     "scheduled_for": "2026-12-28T08:30:00Z"
+  },
+  {
+    "question": "A triangular sale sign offers $20 off at a 30° corner and $35 off at a 45° corner. What is the measure of the third interior angle?",
+    "topic": "Visual Geometry & Missing Angle",
+    "difficulty": "HARD",
+    "timer": 25,
+    "timer_style": "ring",
+    "theme": "Emerald Coral",
+    "voice": "en-GB-RyanNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-23T15:07:21Z",
+    "video_id": "YMDWDMIYDrU",
+    "scheduled_for": "2026-12-28T14:30:00Z"
   }
 ]
