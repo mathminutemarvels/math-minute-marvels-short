@@ -1376,5 +1376,18 @@
     "created_at_utc": "2026-12-23T19:41:03Z",
     "video_id": "Cmtm00Vciuc",
     "scheduled_for": "2026-12-29T02:30:00Z"
+  },
+  {
+    "question": "A $200 gadget is raised by twenty percentage then lowered by twenty five percentage. What is the net percentage change?",
+    "topic": "Percentage Increase & Reverse Trick",
+    "difficulty": "HARD",
+    "timer": 25,
+    "timer_style": "ring",
+    "theme": "Solar Sky",
+    "voice": "en-US-GuyNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-24T07:39:57Z",
+    "video_id": "SqCJtWdLrzM",
+    "scheduled_for": "2026-12-29T08:30:00Z"
   }
 ]
