@@ -1389,5 +1389,18 @@
     "created_at_utc": "2026-12-24T07:39:57Z",
     "video_id": "SqCJtWdLrzM",
     "scheduled_for": "2026-12-29T08:30:00Z"
+  },
+  {
+    "question": "Store A sells 2 L of juice for $5, Store B sells 3 L for $7. Which store has the lower price per liter, and express the cheaper price per liter as a fraction of the higher price per liter?",
+    "topic": "Fraction & Ratio Quick Comparison",
+    "difficulty": "EASY",
+    "timer": 12,
+    "timer_style": "ring",
+    "theme": "Emerald Coral",
+    "voice": "en-GB-RyanNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-24T15:01:41Z",
+    "video_id": "pjUyTbty_w4",
+    "scheduled_for": "2026-12-29T14:30:00Z"
   }
 ]
