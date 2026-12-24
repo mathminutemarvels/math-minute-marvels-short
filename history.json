@@ -1402,5 +1402,18 @@
     "created_at_utc": "2026-12-24T15:01:41Z",
     "video_id": "pjUyTbty_w4",
     "scheduled_for": "2026-12-29T14:30:00Z"
+  },
+  {
+    "question": "A checkout totals $45 - $5 × 3 + $20 ÷ 4. What is the final total?",
+    "topic": "Order of Operations (PEMDAS) Trap",
+    "difficulty": "MEDIUM",
+    "timer": 18,
+    "timer_style": "ring",
+    "theme": "Cyber Cyan",
+    "voice": "en-US-ChristopherNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-24T19:39:03Z",
+    "video_id": "cPHlSjN_vWE",
+    "scheduled_for": "2026-12-30T02:30:00Z"
   }
 ]
