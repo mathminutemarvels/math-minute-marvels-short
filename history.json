@@ -1415,5 +1415,18 @@
     "created_at_utc": "2026-12-24T19:39:03Z",
     "video_id": "cPHlSjN_vWE",
     "scheduled_for": "2026-12-30T02:30:00Z"
+  },
+  {
+    "question": "Sam is 5 years older than his brother Kyle. Together their ages equal $95. How old is Sam?",
+    "topic": "Algebra Age & Balance Riddle",
+    "difficulty": "EASY",
+    "timer": 12,
+    "timer_style": "ring",
+    "theme": "Electric Violet",
+    "voice": "en-US-AriaNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-24T23:43:04Z",
+    "video_id": "B1--xbqHr8E",
+    "scheduled_for": "2026-12-30T08:30:00Z"
   }
 ]
