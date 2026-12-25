@@ -1454,5 +1454,18 @@
     "created_at_utc": "2026-12-25T15:03:45Z",
     "video_id": "chfpyBRk9C8",
     "scheduled_for": "2026-12-31T02:30:00Z"
+  },
+  {
+    "question": "A store lists two items priced at $78 and $22. Using the square difference shortcut, what is the difference of their squares?",
+    "topic": "Square & Square Root Shortcut",
+    "difficulty": "HARD",
+    "timer": 25,
+    "timer_style": "ring",
+    "theme": "Cyber Cyan",
+    "voice": "en-US-ChristopherNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-25T19:26:11Z",
+    "video_id": "FmBfaUSvcss",
+    "scheduled_for": "2026-12-31T08:30:00Z"
   }
 ]
