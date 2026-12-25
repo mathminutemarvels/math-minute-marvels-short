@@ -1428,5 +1428,18 @@
     "created_at_utc": "2026-12-24T23:43:04Z",
     "video_id": "B1--xbqHr8E",
     "scheduled_for": "2026-12-30T08:30:00Z"
+  },
+  {
+    "question": "A triangular store sign shows price tags $20 at a 30° corner and $35 at a 45° corner. What is the measure of the third interior angle?",
+    "topic": "Visual Geometry & Missing Angle",
+    "difficulty": "HARD",
+    "timer": 25,
+    "timer_style": "ring",
+    "theme": "Solar Sky",
+    "voice": "en-US-GuyNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-25T07:52:35Z",
+    "video_id": "zZdV6mnfivg",
+    "scheduled_for": "2026-12-30T14:30:00Z"
   }
 ]
