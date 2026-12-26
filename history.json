@@ -1506,5 +1506,70 @@
     "created_at_utc": "2026-12-26T14:26:31Z",
     "video_id": "X7BZq_hKsBs",
     "scheduled_for": "2027-01-01T08:30:00Z"
+  },
+  {
+    "question": "$2, $6, $14, $30, [?] — what is the next price?",
+    "topic": "Number Sequence & Pattern Puzzle",
+    "difficulty": "EASY",
+    "timer": 12,
+    "timer_style": "ring",
+    "theme": "Cyber Cyan",
+    "voice": "en-US-ChristopherNeural",
+    "mode": "long",
+    "created_at_utc": "2026-12-26T17:50:30Z",
+    "video_id": "aSiUqvrKpRo",
+    "scheduled_for": "2026-12-27T13:30:00Z"
+  },
+  {
+    "question": "Sara is 5 years older than Leo. Their ages sum to 45. How old is Sara?",
+    "topic": "Algebra Age & Balance Riddle",
+    "difficulty": "EASY",
+    "timer": 12,
+    "timer_style": "bar",
+    "theme": "Cyber Cyan",
+    "voice": "en-US-ChristopherNeural",
+    "mode": "long",
+    "created_at_utc": "2026-12-26T17:50:39Z",
+    "video_id": "aSiUqvrKpRo",
+    "scheduled_for": "2026-12-27T13:30:00Z"
+  },
+  {
+    "question": "$15 + 10 ÷ 2 × 4 − $6 = ?",
+    "topic": "Order of Operations (PEMDAS) Trap",
+    "difficulty": "MEDIUM",
+    "timer": 18,
+    "timer_style": "ring",
+    "theme": "Cyber Cyan",
+    "voice": "en-US-ChristopherNeural",
+    "mode": "long",
+    "created_at_utc": "2026-12-26T17:50:44Z",
+    "video_id": "aSiUqvrKpRo",
+    "scheduled_for": "2026-12-27T13:30:00Z"
+  },
+  {
+    "question": "Tea A: 8 oz for $4. Tea B: 12 oz for $5. Ratio of cheaper to higher price per ounce?",
+    "topic": "Fraction & Ratio Quick Comparison",
+    "difficulty": "MEDIUM",
+    "timer": 18,
+    "timer_style": "bar",
+    "theme": "Cyber Cyan",
+    "voice": "en-US-ChristopherNeural",
+    "mode": "long",
+    "created_at_utc": "2026-12-26T17:50:54Z",
+    "video_id": "aSiUqvrKpRo",
+    "scheduled_for": "2026-12-27T13:30:00Z"
+  },
+  {
+    "question": "Calculate 51² − 49² using the square shortcut.",
+    "topic": "Square & Square Root Shortcut",
+    "difficulty": "HARD",
+    "timer": 25,
+    "timer_style": "ring",
+    "theme": "Cyber Cyan",
+    "voice": "en-US-ChristopherNeural",
+    "mode": "long",
+    "created_at_utc": "2026-12-26T17:51:02Z",
+    "video_id": "aSiUqvrKpRo",
+    "scheduled_for": "2026-12-27T13:30:00Z"
   }
 ]
