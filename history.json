@@ -1584,5 +1584,18 @@
     "created_at_utc": "2026-12-26T18:17:18Z",
     "video_id": "-7tnM1kQbk0",
     "scheduled_for": "2027-01-01T14:30:00Z"
+  },
+  {
+    "question": "A coffee shop sells 136 packs of beans at $125 each. What is the total revenue?",
+    "topic": "Speed Mental Multiplication Trick",
+    "difficulty": "EASY",
+    "timer": 12,
+    "timer_style": "ring",
+    "theme": "Solar Sky",
+    "voice": "en-US-GuyNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-26T22:58:12Z",
+    "video_id": "533f-NFPpD8",
+    "scheduled_for": "2027-01-02T02:30:00Z"
   }
 ]
