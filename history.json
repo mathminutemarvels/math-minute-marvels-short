@@ -1636,5 +1636,18 @@
     "created_at_utc": "2026-12-27T18:34:00Z",
     "video_id": "ifbC69Anleo",
     "scheduled_for": "2027-01-03T02:30:00Z"
+  },
+  {
+    "question": "Your order totals $8 + $2 × 5 - $6 ÷ 3. What is the final amount due?",
+    "topic": "Order of Operations (PEMDAS) Trap",
+    "difficulty": "MEDIUM",
+    "timer": 18,
+    "timer_style": "ring",
+    "theme": "Solar Sky",
+    "voice": "en-US-GuyNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-27T23:10:34Z",
+    "video_id": "Kn5w7vl2N2E",
+    "scheduled_for": "2027-01-03T08:30:00Z"
   }
 ]
