@@ -1623,5 +1623,18 @@
     "created_at_utc": "2026-12-27T14:46:15Z",
     "video_id": "OL3sF30y6VQ",
     "scheduled_for": "2027-01-02T14:30:00Z"
+  },
+  {
+    "question": "You’re 4 years younger than your brother. You get $7 per year, he gets $5 per year. Together $176. How old are you?",
+    "topic": "Algebra Age & Balance Riddle",
+    "difficulty": "HARD",
+    "timer": 25,
+    "timer_style": "ring",
+    "theme": "Electric Violet",
+    "voice": "en-US-AriaNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-27T18:34:00Z",
+    "video_id": "ifbC69Anleo",
+    "scheduled_for": "2027-01-03T02:30:00Z"
   }
 ]
