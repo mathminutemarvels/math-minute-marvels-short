@@ -1675,5 +1675,18 @@
     "created_at_utc": "2026-12-28T18:05:06Z",
     "video_id": "c5GtoQgziM4",
     "scheduled_for": "2027-01-04T02:30:00Z"
+  },
+  {
+    "question": "A triangular sign shows $15 off at a 40° corner and $25 off at a 55° corner. Find the missing angle.",
+    "topic": "Visual Geometry & Missing Angle",
+    "difficulty": "EASY",
+    "timer": 12,
+    "timer_style": "ring",
+    "theme": "Electric Violet",
+    "voice": "en-US-AriaNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-28T23:29:15Z",
+    "video_id": "qkxTBEP6cQY",
+    "scheduled_for": "2027-01-04T08:30:00Z"
   }
 ]
