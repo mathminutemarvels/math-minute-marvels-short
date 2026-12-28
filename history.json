@@ -1662,5 +1662,18 @@
     "created_at_utc": "2026-12-28T08:32:27Z",
     "video_id": "ylOrZsd_Raw",
     "scheduled_for": "2027-01-03T14:30:00Z"
+  },
+  {
+    "question": "What is the square root of $3136 using the nearest square shortcut?",
+    "topic": "Square & Square Root Shortcut",
+    "difficulty": "MEDIUM",
+    "timer": 18,
+    "timer_style": "ring",
+    "theme": "Cyber Cyan",
+    "voice": "en-US-ChristopherNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-28T18:05:06Z",
+    "video_id": "c5GtoQgziM4",
+    "scheduled_for": "2027-01-04T02:30:00Z"
   }
 ]
