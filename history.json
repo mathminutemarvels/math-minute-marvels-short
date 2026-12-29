@@ -1727,5 +1727,18 @@
     "created_at_utc": "2026-12-29T15:56:09Z",
     "video_id": "s_Hvtq6dI-Y",
     "scheduled_for": "2027-01-05T08:30:00Z"
+  },
+  {
+    "question": "Emma is twice Noah's age. Five years ago their ages summed to $95. How old is Emma now?",
+    "topic": "Algebra Age & Balance Riddle",
+    "difficulty": "HARD",
+    "timer": 25,
+    "timer_style": "ring",
+    "theme": "Electric Violet",
+    "voice": "en-US-AriaNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-29T20:56:30Z",
+    "video_id": "NVnTX2epfEw",
+    "scheduled_for": "2027-01-05T14:30:00Z"
   }
 ]
