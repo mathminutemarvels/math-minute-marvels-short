@@ -1714,5 +1714,18 @@
     "created_at_utc": "2026-12-29T08:38:44Z",
     "video_id": "tz-hqwvRW7o",
     "scheduled_for": "2027-01-05T02:30:00Z"
+  },
+  {
+    "question": "A coffee shop’s weekly revenue (in thousands) follows the pattern: 5, 11, 23, 47. What is the next revenue value?",
+    "topic": "Number Sequence & Pattern Puzzle",
+    "difficulty": "MEDIUM",
+    "timer": 18,
+    "timer_style": "ring",
+    "theme": "Cyber Cyan",
+    "voice": "en-US-ChristopherNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-29T15:56:09Z",
+    "video_id": "s_Hvtq6dI-Y",
+    "scheduled_for": "2027-01-05T08:30:00Z"
   }
 ]
