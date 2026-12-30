@@ -1766,5 +1766,18 @@
     "created_at_utc": "2026-12-30T08:13:49Z",
     "video_id": "9PhJP1-lSEg",
     "scheduled_for": "2027-01-06T08:30:00Z"
+  },
+  {
+    "question": "A gadget is $96 before discount and $84 after. Using the square‑difference shortcut, find the product of the two prices.",
+    "topic": "Square & Square Root Shortcut",
+    "difficulty": "MEDIUM",
+    "timer": 18,
+    "timer_style": "ring",
+    "theme": "Cyber Cyan",
+    "voice": "en-US-ChristopherNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-30T15:29:46Z",
+    "video_id": "3-OrXqac6_c",
+    "scheduled_for": "2027-01-06T14:30:00Z"
   }
 ]
