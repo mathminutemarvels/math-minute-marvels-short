@@ -1792,5 +1792,18 @@
     "created_at_utc": "2026-12-30T20:23:59Z",
     "video_id": "5a7xGeHK9xI",
     "scheduled_for": "2027-01-07T02:30:00Z"
+  },
+  {
+    "question": "A store sells 96 gadgets at $94 each. Using a speed mental multiplication trick, what is the total revenue?",
+    "topic": "Speed Mental Multiplication Trick",
+    "difficulty": "EASY",
+    "timer": 12,
+    "timer_style": "ring",
+    "theme": "Solar Sky",
+    "voice": "en-US-GuyNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-31T00:37:13Z",
+    "video_id": "Ldd0IdkYVzU",
+    "scheduled_for": "2027-01-07T08:30:00Z"
   }
 ]
