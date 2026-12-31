@@ -1831,5 +1831,18 @@
     "created_at_utc": "2026-12-31T15:38:33Z",
     "video_id": "JXc73M7wayY",
     "scheduled_for": "2027-01-08T02:30:00Z"
+  },
+  {
+    "question": "Liam is 21 years older than Maya. When Liam was Maya's current age, Maya was one third of Liam's current age. Their combined ages equal a bank balance of $105. How old is Liam?",
+    "topic": "Algebra Age & Balance Riddle",
+    "difficulty": "HARD",
+    "timer": 25,
+    "timer_style": "ring",
+    "theme": "Electric Violet",
+    "voice": "en-US-AriaNeural",
+    "mode": "short",
+    "created_at_utc": "2026-12-31T20:39:42Z",
+    "video_id": "Y92m3cYaERI",
+    "scheduled_for": "2027-01-08T08:30:00Z"
   }
 ]
