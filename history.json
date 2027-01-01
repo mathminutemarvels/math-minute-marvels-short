@@ -1883,5 +1883,18 @@
     "created_at_utc": "2027-01-01T15:59:14Z",
     "video_id": "wBfKN1DtOig",
     "scheduled_for": "2027-01-09T08:30:00Z"
+  },
+  {
+    "question": "A triangular billboard shows two interior angles of 30° and 45°. What is the measure of the missing angle?",
+    "topic": "Visual Geometry & Missing Angle",
+    "difficulty": "HARD",
+    "timer": 25,
+    "timer_style": "ring",
+    "theme": "Electric Violet",
+    "voice": "en-US-AriaNeural",
+    "mode": "short",
+    "created_at_utc": "2027-01-01T20:59:17Z",
+    "video_id": "4fX-pFID__w",
+    "scheduled_for": "2027-01-09T14:30:00Z"
   }
 ]
