@@ -1870,5 +1870,18 @@
     "created_at_utc": "2027-01-01T08:42:16Z",
     "video_id": "0PC7G35PjWs",
     "scheduled_for": "2027-01-09T02:30:00Z"
+  },
+  {
+    "question": "Using the square difference shortcut, what is 73² minus 67²?",
+    "topic": "Square & Square Root Shortcut",
+    "difficulty": "EASY",
+    "timer": 12,
+    "timer_style": "ring",
+    "theme": "Cyber Cyan",
+    "voice": "en-US-ChristopherNeural",
+    "mode": "short",
+    "created_at_utc": "2027-01-01T15:59:14Z",
+    "video_id": "wBfKN1DtOig",
+    "scheduled_for": "2027-01-09T08:30:00Z"
   }
 ]
