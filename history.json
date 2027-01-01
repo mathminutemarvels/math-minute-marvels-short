@@ -1857,5 +1857,18 @@
     "created_at_utc": "2027-01-01T00:54:20Z",
     "video_id": "NBMJDGuOsdg",
     "scheduled_for": "2027-01-08T14:30:00Z"
+  },
+  {
+    "question": "Store A sells 3 kg of coffee for $27, Store B sells 5 kg for $40. What is the ratio of B’s price per kg to A’s price per kg?",
+    "topic": "Fraction & Ratio Quick Comparison",
+    "difficulty": "HARD",
+    "timer": 25,
+    "timer_style": "ring",
+    "theme": "Emerald Coral",
+    "voice": "en-GB-RyanNeural",
+    "mode": "short",
+    "created_at_utc": "2027-01-01T08:42:16Z",
+    "video_id": "0PC7G35PjWs",
+    "scheduled_for": "2027-01-09T02:30:00Z"
   }
 ]
