@@ -1896,5 +1896,18 @@
     "created_at_utc": "2027-01-01T20:59:17Z",
     "video_id": "4fX-pFID__w",
     "scheduled_for": "2027-01-09T14:30:00Z"
+  },
+  {
+    "question": "A coffee shop orders 98 bags of beans priced at $99 each. What is the total cost using the speed mental multiplication trick?",
+    "topic": "Speed Mental Multiplication Trick",
+    "difficulty": "MEDIUM",
+    "timer": 18,
+    "timer_style": "ring",
+    "theme": "Solar Sky",
+    "voice": "en-US-GuyNeural",
+    "mode": "short",
+    "created_at_utc": "2027-01-02T00:55:03Z",
+    "video_id": "MF-9Yxums_Y",
+    "scheduled_for": "2027-01-10T02:30:00Z"
   }
 ]
