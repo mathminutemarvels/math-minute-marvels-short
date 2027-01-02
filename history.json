@@ -1909,5 +1909,18 @@
     "created_at_utc": "2027-01-02T00:55:03Z",
     "video_id": "MF-9Yxums_Y",
     "scheduled_for": "2027-01-10T02:30:00Z"
+  },
+  {
+    "question": "A bike originally costs $250. Its price is increased by a certain percentage, then the same percentage is taken off, resulting in a final price of $180. What was the percentage applied?",
+    "topic": "Percentage Increase & Reverse Trick",
+    "difficulty": "HARD",
+    "timer": 25,
+    "timer_style": "ring",
+    "theme": "Emerald Coral",
+    "voice": "en-GB-RyanNeural",
+    "mode": "short",
+    "created_at_utc": "2027-01-02T08:02:58Z",
+    "video_id": "DA7NzqvL3rY",
+    "scheduled_for": "2027-01-10T08:30:00Z"
   }
 ]
